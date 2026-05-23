@@ -36,4 +36,4 @@ Python · SQL · R · Pandas · NumPy · scikit-learn · PyTorch · TensorFlow/K
 
 - [Personal Website](https://mohsen-bahrami.github.io/)
 - [Google Scholar](https://scholar.google.com/citations?user=Y6HN17EAAAAJ&hl=en)
-- [LinkedIn](https://www.linkedin.com/in/mohsen-bahrami-86451314a/)
+- [LinkedIn](https://www.linkedin.com/in/mohsen-bahrami-ai/)
